@@ -1,5 +1,5 @@
 Hi, I'm Arunanshu Arya (Aru) 👋
-B.Tech in Computer Science Engineering @ IIIT Bhubaneswar (Class of 2027)
+B.Tech in Computer Engineering @ IIIT Bhubaneswar (Class of 2027)
 
 📊 Passionate about Data Analytics & Machine Learning — I like turning messy data into decisions and building systems that sense and respond to the real world.
 
